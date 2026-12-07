@@ -3,7 +3,7 @@
 **Die Erfahrungsdatenbank für 3D-Druck-Filamente.**
 Was du beim Drucken lernst, bleibt je Filament gespeichert. Du vergleichst Filamente miteinander und bringst die Werte in jeden Slicer.
 
-Windows · lokal auf deinem Rechner · ohne Konto · ohne Cloud · ohne Abo
+Windows, macOS, Linux · lokal auf deinem Rechner · ohne Konto · ohne Cloud · ohne Abo
 
 **[⬇ Download](https://github.com/Schichtarbeiter/filament-pilot-releases/releases/latest)** · [Website](https://filamentpilot.com) · [English below](#english)
 
@@ -41,8 +41,12 @@ Dein Slicer speichert Temperatur, Fluss und Rückzug. Was du darüber hinaus ler
 - Handy am Drucker: QR-Code scannen, Filamentdaten und Bestand am Drucker
 - Drucker, Ersatzteile und 5 Kalibrier-Werkzeuge
 
+### Filamentverwaltung (ab Personal)
+- Eine Kachel je Rolle: Bestand in kg, Preis, Shops, Datenblätter und Trocknen pflegst du einmal an der Rolle, alle Profile der Rolle bekommen sie
+- Familien: Farben derselben Sorte mit gemeinsamen Werten und gemeinsamem Bestand
+
 ### Auch dabei
-- Bestand, Restmengen und Einkaufsliste
+- Einkaufsliste und Kalibrierplan
 - Hersteller-Modus für Filamenthersteller: Datenblätter pflegen und Karten an Kunden weitergeben
 
 ## Häufige Fragen
@@ -62,6 +66,13 @@ Die Free-Version ist kostenlos. Lizenzen sind Einmalkäufe ohne Abo. Preise: [fi
 **Windows zeigt beim Installieren eine blaue Warnung.**
 Der Installer ist von machbar 3D signiert. Windows kennt jede neue Version erst nach einiger Zeit. Klick auf „Weitere Informationen“ → „Trotzdem ausführen“.
 
+## Hilfe und Rückmeldung
+
+- **Fehler melden:** in der App über Hilfe → Fehler melden oder hier unter [Issues](https://github.com/Schichtarbeiter/filament-pilot-releases/issues/new/choose)
+- **Fragen, Ideen, eigene Ergebnisse:** [Diskussionen](https://github.com/Schichtarbeiter/filament-pilot-releases/discussions)
+- **Funktionsvideos:** [filamentpilot.com/anleitungen](https://filamentpilot.com/anleitungen/)
+- **Sicherheitslücke:** vertraulich melden, siehe [SECURITY.md](SECURITY.md)
+
 ---
 
 <a id="english"></a>
@@ -76,9 +87,12 @@ What you learn while printing stays with each filament. You compare filaments si
 - **Read print files** (.gcode, .bgcode, .3mf): see which settings were really printed and what differs from the template; PDF print report
 - **Datasheets:** TDS and SDS per filament; research with sources and a review list, optionally with any AI
 - **Workshop:** shared network database, phone view at the printer via QR code
-- **Also included:** spool stock, remaining amounts, shopping list, manufacturer mode
+- **Filament management (Personal and up):** one tile per spool with stock in kg, price, shops, datasheets and drying, shared by all profiles of the spool; color families with shared values
+- **Also included:** shopping list, calibration plan, manufacturer mode
 
-Windows · local · no account · no cloud · no subscription · app in German and English
+**Help and feedback:** report bugs in the app via Help → Report a bug or under [Issues](https://github.com/Schichtarbeiter/filament-pilot-releases/issues/new/choose) · questions and ideas in [Discussions](https://github.com/Schichtarbeiter/filament-pilot-releases/discussions) · [feature videos](https://filamentpilot.com/en/anleitungen/) · security issues privately, see [SECURITY.md](SECURITY.md)
+
+Windows, macOS, Linux · local · no account · no cloud · no subscription · app in German and English
 
 ---
 
