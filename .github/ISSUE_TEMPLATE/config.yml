@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Frage zur Bedienung / Question about using FilamentPilot"
+    url: https://github.com/Schichtarbeiter/filament-pilot-releases/discussions
+    about: "Fragen bitte in den Diskussionen stellen, dort helfen auch andere Nutzer. / Please ask questions in Discussions, other users can help there too."
+  - name: "Kauf und Lizenz / Purchase and license"
+    url: https://filamentpilot.com/kontakt/
+    about: "Fragen zu Kauf, Rechnung und Lizenzschlüssel bitte über das Kontaktformular oder support@machbar3d.com, damit deine Daten privat bleiben. / For purchase, invoice and license key questions, use the contact page or email support@machbar3d.com."
