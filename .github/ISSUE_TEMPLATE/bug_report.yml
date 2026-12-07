@@ -1,0 +1,69 @@
+name: "Fehler melden / Report a bug"
+description: "Etwas funktioniert nicht wie erwartet. / Something does not work as expected."
+title: "[Fehler / Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Danke, dass du den Fehler meldest!** Bitte fülle die Felder so genau wie möglich aus, dann können wir ihn nachstellen.
+        ⚠️ Alles hier ist öffentlich: bitte **keinen Lizenzschlüssel**, keine E-Mail-Adresse und keine privaten Daten eintragen. Fragen zu Kauf und Lizenz bitte per E-Mail an support@machbar3d.com.
+
+        **Thanks for reporting a bug!** Please fill in the fields as precisely as you can so we can reproduce it.
+        ⚠️ Everything here is public: please **do not post your license key**, email address or private data. For purchase and license questions, email support@machbar3d.com.
+  - type: input
+    id: version
+    attributes:
+      label: "FilamentPilot-Version / FilamentPilot version"
+      description: "Steht unter Einstellungen bzw. im Fenstertitel. / See Settings or the window title."
+      placeholder: "2.6.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: "Betriebssystem / Operating system"
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: slicer
+    attributes:
+      label: "Slicer und Version (falls beteiligt) / Slicer and version (if involved)"
+      placeholder: "OrcaSlicer 2.3.1"
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Was hast du gemacht? / What did you do?"
+      description: "Schritt für Schritt. / Step by step."
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Was ist passiert? / What happened?"
+      description: "Fehlermeldung bitte wörtlich abschreiben. / Please copy any error message exactly."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Was hast du erwartet? / What did you expect?"
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "Screenshots (optional)"
+      description: "Bilder einfach hier hineinziehen. / Drag and drop images here."
+    validations:
+      required: false
