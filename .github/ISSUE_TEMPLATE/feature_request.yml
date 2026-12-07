@@ -1,0 +1,40 @@
+name: "Idee oder Wunsch / Idea or request"
+description: "Eine Idee, was FilamentPilot besser machen kann. / An idea to make FilamentPilot better."
+title: "[Idee / Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Danke für deine Idee!** Beschreibe am besten, was du erreichen willst. Den Weg dahin überlegen wir gemeinsam.
+        ⚠️ Alles hier ist öffentlich: bitte keinen Lizenzschlüssel und keine privaten Daten eintragen.
+
+        **Thanks for your idea!** Tell us what you want to achieve. We will work out the best way together.
+        ⚠️ Everything here is public: please do not post your license key or private data.
+  - type: textarea
+    id: goal
+    attributes:
+      label: "Was willst du erreichen? / What do you want to achieve?"
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: "Wie machst du es heute? / How do you do it today?"
+      description: "Mit welchem Umweg, in welchem Slicer? / Which workaround, in which slicer?"
+    validations:
+      required: false
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Wie stellst du dir die Lösung vor? (optional) / How do you picture the solution? (optional)"
+      description: "Skizzen oder Screenshots gern hier hineinziehen. / Feel free to drag in sketches or screenshots."
+    validations:
+      required: false
+  - type: input
+    id: setup
+    attributes:
+      label: "Drucker und Slicer (optional) / Printer and slicer (optional)"
+      placeholder: "Bambu Lab P1S, Bambu Studio"
+    validations:
+      required: false
